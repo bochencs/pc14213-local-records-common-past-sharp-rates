@@ -1,0 +1,21 @@
+all masks AB e=0.000 n=22 max=0.000000000 known=0.000000000 res=1.1e-10 inaccurate=0
+all masks AB e=0.040 n=22 max=0.195959201 known=0.195959179 res=3.4e-09 inaccurate=0
+all masks AB e=0.200 n=22 max=0.400000011 known=0.400000000 res=3.5e-09 inaccurate=0
+all masks AB e=0.600 n=22 max=0.500000002 known=0.500000000 res=1e-09 inaccurate=0
+one event Z2 fails: value=0.250000000 res=1.4e-10 status=optimal
+one event Z2 restored: value=0.000000002 res=3.3e-10 status=optimal
+one event rotating copies: value=0.000000152 res=6.4e-10 status=optimal
+one event three times: value=0.195959210 res=2.7e-09 status=optimal
+one event complete isolation: value=0.076800012 res=1.1e-09 status=optimal
+all masks isolated p=0.040 q=0.000 n=22 max=0.076800056 Eq20=0.076800000 res=7.3e-09 inaccurate=0
+all masks isolated p=0.040 q=0.010 n=22 max=0.111139767 Eq20=0.111139754 res=8.4e-10 inaccurate=0
+all masks isolated p=0.040 q=0.200 n=22 max=0.190306023 Eq20=0.190305956 res=5.1e-09 inaccurate=0
+all masks isolated p=0.040 q=0.400 n=22 max=0.195959260 Eq20=0.195959179 res=5.7e-09 inaccurate=0
+all masks isolated p=0.120 q=0.030 n=22 max=0.282788180 Eq20=0.282788114 res=5.9e-09 inaccurate=0
+all masks isolated p=0.250 q=0.020 n=22 max=0.420621781 Eq20=0.420621778 res=5.1e-10 inaccurate=0
+all masks isolated p=0.250 q=0.080 n=22 max=0.433012704 Eq20=0.433012702 res=5.7e-10 inaccurate=0
+all masks isolated p=0.450 q=0.100 n=22 max=0.497493725 Eq20=0.497493719 res=5e-09 inaccurate=0
+all masks isolated p=0.500 q=0.000 n=22 max=0.500000021 Eq20=0.500000000 res=9.5e-09 inaccurate=0
+all masks isolated p=0.800 q=0.800 n=22 max=0.500000005 Eq20=0.500000000 res=9e-10 inaccurate=0
+one event final tie with prefix e=0.00 value=-0.000000000 lower=0.000000000 res=4.3e-09 status=optimal
+one event final tie with prefix e=0.04 value=0.120000004 lower=0.067200000 res=1.9e-08 status=optimal
